@@ -136,7 +136,7 @@ El proyecto consiste en un **sistema embebido portátil** para la clasificación
 
 | Foto | Integrante | Rol | intereses | 
 |:----|:-----------|:---|:-------|
-| <img width="240" height="288" alt="image" src="https://github.com/user-attachments/assets/229baebf-81cb-4079-9bcb-3f9cc8ef5a81" />| Johan Daymar Chara Franco | Lider de equipo | Innovacion social, analisis de datos y estructuracion de imformacion.|
+| <img width="240" height="288" alt="Johan Daymar Chara Franco" src="https://github.com/user-attachments/assets/8b6c3a0d-53a3-425d-bdbc-62a40b1849c4" /> | Johan Daymar Chara Franco | Lider de equipo | Innovacion social, analisis de datos y estructuracion de imformacion. |
 |![sebastian.png](./Recursos/sebastian.png) | Wilmer Sebastian Herrera Neira | Diseñador frontend | diseño, programación |
 |<img width="240" height="288" alt="ale" src="https://github.com/user-attachments/assets/3b7af26c-7b55-4fe3-8d5a-4c02d38d1507" />| Alessandra Nicol Palomino Lima| Documentación | redacción técnica |
 |<img width="240" height="288" alt="image" src="https://github.com/user-attachments/assets/6f32328b-37b6-4e85-aef1-4313297dd407" />| José Luis Cepida Castellares | Responsable de investigación| Química, Física, Biología y Cálculo |
