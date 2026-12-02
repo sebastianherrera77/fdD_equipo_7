@@ -134,13 +134,20 @@ El proyecto consiste en un **sistema embebido portátil** para la clasificación
 
 ## Integrantes
 
-| Foto | Integrante | Rol | intereses | 
-|:----|:-----------|:---|:-------|
-| <img width="240" height="288" alt="Johan Daymar Chara Franco" src="https://github.com/user-attachments/assets/8b6c3a0d-53a3-425d-bdbc-62a40b1849c4" /> | Johan Daymar Chara Franco | Lider de equipo | Innovacion social, analisis de datos y estructuracion de imformacion. |
-|![sebastian.png](./Recursos/sebastian.png) | Wilmer Sebastian Herrera Neira | Diseñador frontend | diseño, programación |
-|<img width="240" height="288" alt="ale" src="https://github.com/user-attachments/assets/3b7af26c-7b55-4fe3-8d5a-4c02d38d1507" />| Alessandra Nicol Palomino Lima| Documentación | redacción técnica |
-|<img width="240" height="288" alt="image" src="https://github.com/user-attachments/assets/6f32328b-37b6-4e85-aef1-4313297dd407" />| José Luis Cepida Castellares | Responsable de investigación| Química, Física, Biología y Cálculo |
-| <img width="240" height="288" alt="image" src="https://github.com/user-attachments/assets/14c15ef0-18b5-4a34-94b0-80de2f6d0147" />| José Junior Bances Panaque| Programador | Programación, análisis de datos, simulación |
+| Foto | Integrante | Rol | Intereses |
+| :---: | :--- | :--- | :--- |
+| <img width="240" height="288" alt="Johan Daymar Chara Franco" src="https://github.com/user-attachments/assets/8b6c3a0d-53a3-425d-bdbc-62a40b1849c4" /> | Johan Daymar Chara Franco | Líder de equipo | Innovación social, análisis de datos y estructuración de información. |
+| <img width="240" height="288" alt="Wilmer Sebastian Herrera Neira" src="<img width="2016" height="2134" alt="Wilmer" src="https://github.com/user-attachments/assets/a1c82501-1c6f-49fa-8c64-b0f217ff1232" />" /> | Wilmer Sebastian Herrera Neira | Diseñador frontend | Diseño, programación. |
+| <img width="240" height="288" alt="Alessandra Nicol Palomino Lima" src="<img width="1111" height="1416" alt="Alessandra" src="https://github.com/user-attachments/assets/a76a25ee-e6b6-46ec-a82b-eff05715a9eb" />" /> | Alessandra Nicol Palomino Lima | Documentación | Redacción técnica. |
+| <img width="240" height="288" alt="José Luis Cepida Castellanes" src="<img width="1111" height="1416" alt="José Luis" src="https://github.com/user-attachments/assets/3a7ad926-dd3b-433c-b485-e121286c59c6" />" /> | José Luis Cepida Castellanes | Responsable de investigación | Química, Física, Biología y Cálculo. |
+| <img width="240" height="288" alt="José Junior Bances Panaque" src="<img width="1111" height="1415" alt="Bances" src="https://github.com/user-attachments/assets/a8d5379d-7ce1-4893-b123-a5f0ed67a84d" />" /> | José Junior Bances Panaque | Programador | Programación, análisis de datos, simulación. |
 
-**Resumen Final**
-Este README presenta información resumida de cada uno de los integrantes de este equipo, así como lo qué nos motiva y en qué ODS queremos enfocar y orientar nuestro trabajo durante el curso
+## 📌 Resumen Final
+
+<div align="justify">
+
+Este documento reúne el perfil de cada integrante del **Equipo 07** de la Universidad Peruana Cayetano Heredia, la problemática identificada en la evaluación de suelos agrícolas del país y la orientación de nuestro proyecto hacia los **Objetivos de Desarrollo Sostenible (ODS 15, ODS 2 y ODS 9)** durante el curso **Fundamentos de Diseño (2026-2)**.
+
+A través de la integración interdisciplinaria entre **Ingeniería Ambiental**, **Ingeniería Informática** e **Ingeniería Industrial**, buscamos aportar una solución tecnológica accesible para estimar la clase textural del suelo bajo el criterio **USDA** —con apoyo de parámetros medidos en campo y datos georreferenciados de **OpenLandMap**— y orientar la recomendación de cultivos aptos de manera responsable y sostenible.
+
+</div>
