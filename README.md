@@ -132,15 +132,15 @@ El proyecto consiste en un **sistema embebido portátil** para la clasificación
 
 </div>
 
-## Integrantes
+## 👥 Integrantes
 
 | Foto | Integrante | Rol | Intereses |
 | :---: | :--- | :--- | :--- |
-| <img width="240" height="288" alt="Johan Daymar Chara Franco" src="https://github.com/user-attachments/assets/8b6c3a0d-53a3-425d-bdbc-62a40b1849c4" /> | Johan Daymar Chara Franco | Líder de equipo | Innovación social, análisis de datos y estructuración de información. |
-| <img width="240" height="288" alt="Wilmer Sebastian Herrera Neira" src="<img width="2016" height="2134" alt="Wilmer" src="https://github.com/user-attachments/assets/a1c82501-1c6f-49fa-8c64-b0f217ff1232" />" /> | Wilmer Sebastian Herrera Neira | Diseñador frontend | Diseño, programación. |
-| <img width="240" height="288" alt="Alessandra Nicol Palomino Lima" src="<img width="1111" height="1416" alt="Alessandra" src="https://github.com/user-attachments/assets/a76a25ee-e6b6-46ec-a82b-eff05715a9eb" />" /> | Alessandra Nicol Palomino Lima | Documentación | Redacción técnica. |
-| <img width="240" height="288" alt="José Luis Cepida Castellanes" src="<img width="1111" height="1416" alt="José Luis" src="https://github.com/user-attachments/assets/3a7ad926-dd3b-433c-b485-e121286c59c6" />" /> | José Luis Cepida Castellanes | Responsable de investigación | Química, Física, Biología y Cálculo. |
-| <img width="240" height="288" alt="José Junior Bances Panaque" src="<img width="1111" height="1415" alt="Bances" src="https://github.com/user-attachments/assets/a8d5379d-7ce1-4893-b123-a5f0ed67a84d" />" /> | José Junior Bances Panaque | Programador | Programación, análisis de datos, simulación. |
+| <img width="110" alt="Johan Daymar Chara Franco" src="https://github.com/user-attachments/assets/8b6c3a0d-53a3-425d-bdbc-62a40b1849c4" /> | Johan Daymar Chara Franco | Líder de equipo | Innovación social, análisis de datos y estructuración de información. |
+| <img width="110" alt="Wilmer Sebastian Herrera Neira" src="PEGA_URL_WILMER" /> | Wilmer Sebastian Herrera Neira | Diseñador frontend | Diseño, programación. |
+| <img width="110" alt="Alessandra Nicol Palomino Lima" src="PEGA_URL_ALESSANDRA" /> | Alessandra Nicol Palomino Lima | Documentación | Redacción técnica. |
+| <img width="110" alt="José Luis Cepida Castellanes" src="PEGA_URL_JOSE_LUIS" /> | José Luis Cepida Castellanes | Responsable de investigación | Química, Física, Biología y Cálculo. |
+| <img width="110" alt="José Junior Bances Panaque" src="PEGA_URL_JOSE_JUNIOR" /> | José Junior Bances Panaque | Programador | Programación, análisis de datos, simulación. |
 
 ## 📌 Resumen Final
 
