@@ -137,10 +137,10 @@ El proyecto consiste en un **sistema embebido portátil** para la clasificación
 | Foto | Integrante | Rol | Intereses |
 | :---: | :--- | :--- | :--- |
 | <img width="110" alt="Johan Daymar Chara Franco" src="https://github.com/user-attachments/assets/8b6c3a0d-53a3-425d-bdbc-62a40b1849c4" /> | Johan Daymar Chara Franco | Líder de equipo | Innovación social, análisis de datos y estructuración de información. |
-| <img width="110" alt="Wilmer Sebastian Herrera Neira" src="PEGA_URL_WILMER" /> | Wilmer Sebastian Herrera Neira | Diseñador frontend | Diseño, programación. |
-| <img width="110" alt="Alessandra Nicol Palomino Lima" src="PEGA_URL_ALESSANDRA" /> | Alessandra Nicol Palomino Lima | Documentación | Redacción técnica. |
-| <img width="110" alt="José Luis Cepida Castellanes" src="PEGA_URL_JOSE_LUIS" /> | José Luis Cepida Castellanes | Responsable de investigación | Química, Física, Biología y Cálculo. |
-| <img width="110" alt="José Junior Bances Panaque" src="PEGA_URL_JOSE_JUNIOR" /> | José Junior Bances Panaque | Programador | Programación, análisis de datos, simulación. |
+| <img width="110" alt="Wilmer Sebastian Herrera Neira" src="https://github.com/user-attachments/assets/2c0d6c2a-26d8-4223-94b3-0e3970c1c3ae" /> | Wilmer Sebastian Herrera Neira | Diseñador frontend | Diseño, programación. |
+| <img width="110" alt="Alessandra Nicol Palomino Lima" src="https://github.com/user-attachments/assets/ec357606-c4bc-42b5-b3e9-db8fd068295b" /> | Alessandra Nicol Palomino Lima | Documentación | Redacción técnica. |
+| <img width="110" alt="José Luis Cepida Castellanes" src="https://github.com/user-attachments/assets/ae514560-3cce-4ee7-94a9-f9749623471f" /> | José Luis Cepida Castellanes | Responsable de investigación | Química, Física, Biología y Cálculo. |
+| <img width="110" alt="José Junior Bances Panaque" src="https://github.com/user-attachments/assets/f296e8ff-3296-413a-b808-47e1ad5ebd97" /> | José Junior Bances Panaque | Programador | Programación, análisis de datos, simulación. |
 
 ## 📌 Resumen Final
 
