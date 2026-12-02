@@ -128,7 +128,8 @@ El proyecto consiste en un **sistema embebido portátil** para la clasificación
 
 <div align="center">
 
-<img src="AQUI_VA_EL_NUEVO_ENLACE_O_RUTA_DE_LA_SEGUNDA_IMAGEN" alt="Fotografía del equipo" width="75%" />
+<img src="<img width="1445" height="1088" alt="integrantes" src="https://github.com/user-attachments/assets/d0f410cb-fa5e-440f-b7fd-258a61b206a9" />
+" alt="Fotografía del equipo" width="75%" />
 
 </div>
 
