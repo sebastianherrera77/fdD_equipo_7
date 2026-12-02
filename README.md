@@ -122,9 +122,15 @@ El proyecto consiste en un **sistema embebido portátil** para la clasificación
 
 ----------
 
-📸 **Fotografia del equipo**
+📸 **Fotografía del equipo**
 
-----<img width="4032" height="3024" alt="image" src="https://github.com/user-attachments/assets/888a5b24-4f43-4b1c-86f6-fe9a15e42b77" />
+---
+
+<div align="center">
+
+<img src="AQUI_VA_EL_NUEVO_ENLACE_O_RUTA_DE_LA_SEGUNDA_IMAGEN" alt="Fotografía del equipo" width="75%" />
+
+</div>
 
 ## Integrantes
 
