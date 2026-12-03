@@ -45,8 +45,7 @@ En operación, el sistema obtiene las medidas de los parámetros mediante la **s
   
 Se presenta el diseño conceptual del prototipo AllpaTech, cuyos componentes se encuentran identificados mediante globos numerados.
 
-![Boceto de solución 2](C:\Users\JOSE LUIS\Downloads\WhatsApp Image 2026-12-02 at 21.06.08.jpeg)
-
+![Boceto de solución 2](<BOCETOS/WhatsApp Image 2026-12-02 at 21.06.08.jpeg>)
 
 ### Identificación de componentes
 
