@@ -59,8 +59,8 @@ En operación, el sistema obtiene las medidas de los parámetros mediante la **s
 | 6 | ESP32 sobre placa de expansión |
 | 7 | Batería 18650 con portapilas |
 | 8 | GPS BN-220 |
-| 9 | Módulo azul (sin identificar) |
-| 10 | Módulos negros inferiores (sin identificar) |
+| 9 | Módulo azul  |
+| 10 | Módulos negros inferiores  |
 | 11 | Sonda de temperatura DS18B20 |
 | 12 | Sonda de pH (varilla metálica) |
 | 13 | Sensor de humedad SEN-00160 (dos puntas) |
