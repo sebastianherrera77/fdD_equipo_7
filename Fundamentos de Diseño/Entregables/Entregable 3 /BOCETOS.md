@@ -38,3 +38,33 @@ En operación, el sistema obtiene las medidas de los parámetros mediante la **s
 | **Interno** | Batería de litio de 3.7 V | Fuente de alimentación interna de 3.7 V |
 | **Interno** | Regulador de voltaje | Regulador interno para alimentación del ESP32 |
 | **Interno** | Borneras | Bloques de conexión interna para cables |
+
+
+## Boceto de solución 2
+
+  
+Se presenta el diseño conceptual del prototipo AllpaTech, cuyos componentes se encuentran identificados mediante globos numerados.
+
+![Boceto de solución 2](C:\Users\JOSE LUIS\Downloads\WhatsApp Image 2026-12-02 at 21.06.08.jpeg)
+
+
+### Identificación de componentes
+
+| N.° | Componente |
+|:---:|---|
+| 1 | Carcasa negra, vertical (cuerpo + tapa) |
+| 2 | Marco impreso en 3D del LCD |
+| 3 | Pantalla LCD 16×2 (con adaptador I2C) |
+| 4 | Pulsador rojo |
+| 5 | Interruptor lateral (pared derecha) |
+| 6 | ESP32 sobre placa de expansión |
+| 7 | Batería 18650 con portapilas |
+| 8 | GPS BN-220 |
+| 9 | Módulo azul (sin identificar) |
+| 10 | Módulos negros inferiores (sin identificar) |
+| 11 | Sonda de temperatura DS18B20 |
+| 12 | Sonda de pH (varilla metálica) |
+| 13 | Sensor de humedad SEN-00160 (dos puntas) |
+| 14 | Pasacables inferiores de las sondas |
+| 15 | Cableado interno y cables flexibles (punteado) |
+| 16 | Tornillos de la tapa (×4) |
