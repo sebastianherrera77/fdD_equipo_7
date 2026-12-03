@@ -43,7 +43,7 @@ En operación, el sistema obtiene las medidas de los parámetros mediante la **s
 ## Boceto de solución 1
 
 ![Boceto de solución 1](<<img width="866" height="616" alt="Screenshot 2026-12-02 215634" src="https://github.com/user-attachments/assets/2dc4a332-efaf-4234-882e-1b7fdaafbe95" />
->)
+
 
 ### Identificación de componentes
 
