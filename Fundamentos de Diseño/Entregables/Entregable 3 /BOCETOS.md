@@ -40,6 +40,30 @@ En operación, el sistema obtiene las medidas de los parámetros mediante la **s
 | **Interno** | Borneras | Bloques de conexión interna para cables |
 
 
+## Boceto de solución 1
+
+![Boceto de solución 1](<<img width="866" height="616" alt="Screenshot 2026-12-02 215634" src="https://github.com/user-attachments/assets/2dc4a332-efaf-4234-882e-1b7fdaafbe95" />
+>)
+
+### Identificación de componentes
+
+| N.° | Componente |
+|:---:|---|
+| 1 | Empuñadura |
+| 2 | Vástago |
+| 3 | Carcasa |
+| 4 | Pantalla táctil |
+| 5 | Placa principal |
+| 6 | Módulo GPS |
+| 7 | Batería |
+| 8 | Puerto USB-C |
+| 9 | Interruptor y LED |
+| 10 | Marco en U |
+| 11 | Cable interno |
+| 12 | Sensor óptico |
+| 13 | Anillos de electrodos |
+| 14 | Punta cónica |
+
 ## Boceto de solución 2
 
 
