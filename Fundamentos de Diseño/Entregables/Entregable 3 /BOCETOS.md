@@ -44,8 +44,8 @@ En operación, el sistema obtiene las medidas de los parámetros mediante la **s
 
 
 
-![Boceto de solución 2](<BOCETOS/<img width="1600" height="945" alt="WhatsApp Image 2026-12-02 at 21 06 08" src="https://github.com/user-attachments/assets/797f68e2-bfda-4108-aa4d-4b0e37f5b69f" />
->)
+<img width="1600" height="945" alt="WhatsApp Image 2026-12-02 at 21 06 08" src="https://github.com/user-attachments/assets/797f68e2-bfda-4108-aa4d-4b0e37f5b69f" />
+
 
 ### Identificación de componentes
 
