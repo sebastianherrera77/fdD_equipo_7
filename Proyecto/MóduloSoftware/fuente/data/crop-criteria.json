@@ -1,0 +1,5063 @@
+{
+  "version": 4,
+  "origin": "catalogo_configurado_usuario",
+  "sourceSha256": "257e0ca75f47f32cfe51d10007603a74b71f8add41db07cda7e3ac2c4c7ae7c4",
+  "crops": [
+    {
+      "id": 1,
+      "name": "Arándano",
+      "scientificName": "Vaccinium corymbosum",
+      "zone": "Costa Norte/Central; selección de cultivares de bajo requerimiento de frío y manejo de acidez",
+      "ph": [
+        4.0,
+        5.0
+      ],
+      "temperature": [
+        18.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 2,
+      "name": "Palto Hass",
+      "scientificName": "Persea americana",
+      "zone": "Costa Norte/Central/Sur; valles irrigados y suelos bien drenados",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        20.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–25 °C de día y aproximadamente 10 °C de noche, para fecundación y cuajado; no es un óptimo anual",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.3,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 3,
+      "name": "Vid",
+      "scientificName": "Vitis vinifera",
+      "zone": "Costa Norte/Central/Sur; valles irrigados; manejo según uva de mesa, vino o pisco",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        18.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 4,
+      "name": "Mango",
+      "scientificName": "Mangifera indica",
+      "zone": "Costa Norte; principalmente valles cálidos irrigados de Piura y Lambayeque",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        24.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "24–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 5,
+      "name": "Espárrago",
+      "scientificName": "Asparagus officinalis",
+      "zone": "Costa Norte/Central/Sur; irrigaciones con drenaje",
+      "ph": [
+        6.0,
+        6.7
+      ],
+      "temperature": [
+        15.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 1.5,
+      "ecMax": 4.1,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 6,
+      "name": "Mandarina",
+      "scientificName": "Citrus reticulata",
+      "zone": "Costa Central; valles irrigados; también Selva Alta",
+      "ph": [
+        6.0,
+        6.8
+      ],
+      "temperature": [
+        23.0,
+        34.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "23–34 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.7,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 7,
+      "name": "Naranja dulce",
+      "scientificName": "Citrus sinensis",
+      "zone": "Costa Norte/Central irrigada y Selva Alta; selección de variedad y portainjerto",
+      "ph": [
+        5.0,
+        6.0
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.7,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 8,
+      "name": "Limón sutil",
+      "scientificName": "Citrus × aurantiifolia",
+      "zone": "Costa Norte cálida; valles irrigados",
+      "ph": [
+        6.0,
+        6.5
+      ],
+      "temperature": [
+        26.0,
+        32.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "26–32 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.7,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 9,
+      "name": "Limón Tahití",
+      "scientificName": "Citrus × latifolia",
+      "zone": "Costa Norte cálida y Selva Alta; adaptación local por verificar",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        20.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.7,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 10,
+      "name": "Toronja",
+      "scientificName": "Citrus × paradisi",
+      "zone": "Valles cálidos irrigados de Costa Norte/Central; selección de portainjerto",
+      "ph": [
+        6.5,
+        7.3
+      ],
+      "temperature": [
+        18.0,
+        32.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–32 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 11,
+      "name": "Granada",
+      "scientificName": "Punica granatum",
+      "zone": "Costa Central/Sur; valles irrigados y ambientes secos",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        23.0,
+        32.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "23–32 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 2,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 12,
+      "name": "Olivo",
+      "scientificName": "Olea europaea",
+      "zone": "Costa Sur; valles e irrigaciones de clima seco",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        20.0,
+        34.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–34 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        70
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": 2.7,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 13,
+      "name": "Banano",
+      "scientificName": "Musa acuminata, cultivares del grupo AAA",
+      "zone": "Costa Norte tropical irrigada y Selva",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        23.0,
+        33.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "23–33 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        95
+      ],
+      "ambientHumidity": [
+        75,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 14,
+      "name": "Papaya",
+      "scientificName": "Carica papaya",
+      "zone": "Costa Norte tropical y Selva Alta/Baja; evitar frío y anegamiento",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        21.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "21–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 15,
+      "name": "Maracuyá",
+      "scientificName": "Passiflora edulis",
+      "zone": "Costa Norte/Central cálida irrigada y Selva Alta; distinguir tipo amarillo y morado",
+      "ph": [
+        6.0,
+        8.0
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 16,
+      "name": "Granadilla",
+      "scientificName": "Passiflora ligularis",
+      "zone": "Selva Alta y valles de Yunga; Pasco, Junín y otros ámbitos productores; no se presume aptitud de la costa desértica",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        22.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 17,
+      "name": "Chirimoya",
+      "scientificName": "Annona cherimola",
+      "zone": "Valles de Yunga y Sierra Baja; cabeceras de valles de la vertiente occidental",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        17.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "17–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Clay Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 18,
+      "name": "Guanábana",
+      "scientificName": "Annona muricata",
+      "zone": "Costa Norte tropical y Selva; sin heladas",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 19,
+      "name": "Lúcuma",
+      "scientificName": "Pouteria lucuma",
+      "zone": "Costa Central irrigada y valles de Yunga",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        21.0,
+        27.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "21–27 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 20,
+      "name": "Guayaba",
+      "scientificName": "Psidium guajava",
+      "zone": "Ambientes cálidos de Costa Norte y Selva; validar cultivar y localidad",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        20.0,
+        33.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–33 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1.5,
+      "ecMax": 3,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 21,
+      "name": "Higuera",
+      "scientificName": "Ficus carica",
+      "zone": "Costa Central/Sur; valles secos irrigados",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        16.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 2,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 22,
+      "name": "Palmera datilera",
+      "scientificName": "Phoenix dactylifera",
+      "zone": "Potencial en costa árida cálida irrigada; exige comprobar calor acumulado y condiciones de maduración",
+      "ph": [
+        6.5,
+        8.0
+      ],
+      "temperature": [
+        26.0,
+        45.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "26–45 °C, período de promedio no especificado; no representa una consigna térmica constante",
+      "soilMoistureCC": [
+        55,
+        70
+      ],
+      "ambientHumidity": [
+        35,
+        55
+      ],
+      "ecMin": 2,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 23,
+      "name": "Pecano",
+      "scientificName": "Carya illinoinensis",
+      "zone": "Costa Central/Sur; valles irrigados; verificar requerimiento de frío del cultivar",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        15.0,
+        35.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–35 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loamy Sand",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 24,
+      "name": "Fresa",
+      "scientificName": "Fragaria × ananassa",
+      "zone": "Costa Central, especialmente valles irrigados; también valles interandinos según cultivar",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–22 °C para fructificación; 23–28 °C para crecimiento vegetativo; el manual no define media diaria",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 0.6,
+      "ecMax": 1,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 25,
+      "name": "Frambuesa",
+      "scientificName": "Rubus idaeus",
+      "zone": "Costa con adaptación específica de cultivar; dispone de una guía para condiciones costeras",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        14.0,
+        19.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–19 °C, óptimo consignado; estadístico diario no especificado",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 0.6,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 26,
+      "name": "Membrillo",
+      "scientificName": "Cydonia oblonga",
+      "zone": "Valles de Costa Central y Sierra Baja; comprobar requerimiento de frío",
+      "ph": [
+        6.0,
+        6.5
+      ],
+      "temperature": [
+        10.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "10–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 27,
+      "name": "Durazno",
+      "scientificName": "Prunus persica",
+      "zone": "Valles costeros y Sierra Baja; en costa, cultivares de bajo requerimiento de frío",
+      "ph": [
+        5.5,
+        6.3
+      ],
+      "temperature": [
+        20.0,
+        33.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–33 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.7,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 28,
+      "name": "Manzano",
+      "scientificName": "Malus domestica",
+      "zone": "Valles de Costa Central y Sierra; en costa, selección estricta de cultivar y manejo de dormancia",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        14.0,
+        27.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–27 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.7,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 29,
+      "name": "Tuna",
+      "scientificName": "Opuntia ficus-indica",
+      "zone": "Costa árida y valles interandinos secos; distinguir producción de fruta y de cochinilla",
+      "ph": [
+        7.0,
+        7.5
+      ],
+      "temperature": [
+        18.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        50,
+        65
+      ],
+      "ambientHumidity": [
+        40,
+        60
+      ],
+      "ecMin": null,
+      "ecMax": 2.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sand",
+        "Sandy Clay"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 30,
+      "name": "Pitahaya amarilla",
+      "scientificName": "Selenicereus megalanthus, sin. Hylocereus megalanthus",
+      "zone": "Selva Alta de Amazonas; la referencia consultada no demuestra aptitud general de la costa",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        18.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–25 °C, condición de manejo; media diaria/día-noche no especificada",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        60,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 31,
+      "name": "Tomate",
+      "scientificName": "Solanum lycopersicum (sin. Lycopersicon esculentum)",
+      "zone": "Costa Norte/Central/Sur irrigada; Lima, Ica, La Libertad, Lambayeque y Arequipa",
+      "ph": [
+        5.8,
+        6.8
+      ],
+      "temperature": [
+        23.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "Cuajado: 23–26 °C de día y 14–17 °C de noche,; referencia bajo condiciones protegidas",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 1,
+      "ecMax": 2.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 32,
+      "name": "Pimiento dulce",
+      "scientificName": "Capsicum annuum",
+      "zone": "Costa Norte/Central/Sur; Lima, Ica, La Libertad, Lambayeque, Áncash y Arequipa",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        18.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 33,
+      "name": "Ají amarillo o escabeche",
+      "scientificName": "Capsicum baccatum var. pendulum",
+      "zone": "Costa irrigada; Lima, Barranca, Áncash, Lambayeque, La Libertad y Arequipa",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        16.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–24 °C, período de promedio no especificado; cartilla conjunta de ajíes",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 34,
+      "name": "Ají panca",
+      "scientificName": "Capsicum chinense",
+      "zone": "Costa irrigada; valles de Lima y otras zonas costeras incluidas en la cartilla de ajíes",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        16.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–24 °C, período de promedio no especificado; cartilla conjunta de ajíes",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 35,
+      "name": "Rocoto",
+      "scientificName": "Capsicum pubescens",
+      "zone": "Selva Alta (Oxapampa) y valles templados de Arequipa; no se presume aptitud costera general",
+      "ph": [
+        5.5,
+        6.0
+      ],
+      "temperature": [
+        18.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 36,
+      "name": "Pepino o pepinillo",
+      "scientificName": "Cucumis sativus",
+      "zone": "Costa Central irrigada; Rímac, Chillón, Lurín, Huaral-Chancay y Cañete",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": 1,
+      "ecMax": 2.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 37,
+      "name": "Melón cantalupo",
+      "scientificName": "Cucumis melo, grupo Reticulatus",
+      "zone": "Costa Norte/Central; Ica, Lima, Huaral-Chancay, Barranca y La Libertad",
+      "ph": [
+        6.0,
+        6.8
+      ],
+      "temperature": [
+        20.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–24 °C, período de promedio no especificado; cartilla general de melón",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        70
+      ],
+      "ecMin": 1,
+      "ecMax": 2.2,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 38,
+      "name": "Sandía",
+      "scientificName": "Citrullus lanatus",
+      "zone": "Costa Norte/Central irrigada; Ica, Lima, Huaral-Chancay y La Libertad",
+      "ph": [
+        5.0,
+        6.8
+      ],
+      "temperature": [
+        22.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 39,
+      "name": "Zapallo macre",
+      "scientificName": "Cucurbita maxima",
+      "zone": "Costa Norte/Central/Sur; Lima, Ica, Áncash, La Libertad, Arequipa y Tacna",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        15.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 40,
+      "name": "Zapallito italiano o zucchini",
+      "scientificName": "Cucurbita pepo, grupo Zucchini",
+      "zone": "Costa Central; Rímac, Chillón, Lurín, Huaral-Chancay y Cañete",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        18.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1.2,
+      "ecMax": 4.9,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 41,
+      "name": "Berenjena",
+      "scientificName": "Solanum melongena",
+      "zone": "Costa Central irrigada; Rímac, Chillón y Lurín",
+      "ph": [
+        5.5,
+        7.2
+      ],
+      "temperature": [
+        22.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 42,
+      "name": "Lechuga",
+      "scientificName": "Lactuca sativa",
+      "zone": "Costa Central/Sur y valles interandinos; Lima, Huaral, Cañete, Arequipa, Tarma y Callejón de Huaylas",
+      "ph": [
+        6.0,
+        6.8
+      ],
+      "temperature": [
+        10.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "10–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.3,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 43,
+      "name": "Espinaca",
+      "scientificName": "Spinacia oleracea",
+      "zone": "Costa Central y valles interandinos; Lima, Huaral, Cañete, Tarma y Huancayo",
+      "ph": [
+        6.0,
+        6.8
+      ],
+      "temperature": [
+        13.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "13–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1,
+      "ecMax": 2,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 44,
+      "name": "Acelga",
+      "scientificName": "Beta vulgaris var. cicla",
+      "zone": "Costa Central y valles interandinos; Rímac, Chillón y Tarma",
+      "ph": [
+        6.0,
+        6.7
+      ],
+      "temperature": [
+        14.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 2,
+      "ecMax": 3.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 45,
+      "name": "Repollo o col",
+      "scientificName": "Brassica oleracea var. capitata",
+      "zone": "Costa Norte/Central/Sur y valles interandinos; Lima, Huaral, Cañete, La Libertad, Arequipa y Junín",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        15.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1,
+      "ecMax": 1.8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 46,
+      "name": "Coliflor",
+      "scientificName": "Brassica oleracea var. botrytis",
+      "zone": "Costa Central/Sur y valles interandinos; Lima, Huaral, Arequipa y Tarma",
+      "ph": [
+        6.0,
+        6.8
+      ],
+      "temperature": [
+        14.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 47,
+      "name": "Brócoli",
+      "scientificName": "Brassica oleracea var. italica",
+      "zone": "Costa Central irrigada; Lima, Cañete, Huaral-Chancay, Ica y Chincha",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        14.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1.2,
+      "ecMax": 2.8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 48,
+      "name": "Col china",
+      "scientificName": "Brassica rapa subsp. pekinensis (sin. Brassica campestris subsp. pekinensis)",
+      "zone": "Costa Central; Rímac, Chillón, Cañete y Huaral-Chancay",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        15.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 49,
+      "name": "Caigua",
+      "scientificName": "Cyclanthera pedata",
+      "zone": "Costa Norte/Central; Lima, Huaral-Chancay, Cañete y Lambayeque",
+      "ph": [
+        6.5,
+        7.0
+      ],
+      "temperature": [
+        12.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.8,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 50,
+      "name": "Apio",
+      "scientificName": "Apium graveolens var. dulce",
+      "zone": "Costa Central y valles interandinos; Lima, Huaral, Cañete y Tarma",
+      "ph": [
+        6.5,
+        6.8
+      ],
+      "temperature": [
+        16.0,
+        21.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–21 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        85,
+        95
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": 1,
+      "ecMax": 1.8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 51,
+      "name": "Cebolla de bulbo",
+      "scientificName": "Allium cepa",
+      "zone": "Costa Norte/Central/Sur y valles interandinos; Lima, Ica, Arequipa, Piura, Áncash y Tacna",
+      "ph": [
+        5.8,
+        6.5
+      ],
+      "temperature": [
+        13.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "13–24 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        70
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.2,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 52,
+      "name": "Ajo",
+      "scientificName": "Allium sativum",
+      "zone": "Costa Central/Sur y valles interandinos; Lima, Huaral, Arequipa, Cajamarca, Áncash y Huánuco",
+      "ph": [
+        5.8,
+        6.5
+      ],
+      "temperature": [
+        8.0,
+        12.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "8–12 °C en primeras etapas; 18–22 °C durante desarrollo del bulbo, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 1,
+      "ecMax": 3.9,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 53,
+      "name": "Poro o puerro",
+      "scientificName": "Allium ampeloprasum var. porrum",
+      "zone": "Costa Central y valles interandinos; Lima, Huaral, Cañete y Tarma",
+      "ph": [
+        6.0,
+        6.8
+      ],
+      "temperature": [
+        15.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–22 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 54,
+      "name": "Zanahoria",
+      "scientificName": "Daucus carota subsp. sativus",
+      "zone": "Costa Central/Sur y valles interandinos; Lima, Arequipa, Tarma y Callejón de Huaylas",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        15.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 0.6,
+      "ecMax": 1,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 55,
+      "name": "Betarraga de mesa",
+      "scientificName": "Beta vulgaris, grupo Conditiva",
+      "zone": "Costa Norte/Central y valles interandinos; Lima, Huaral, Cañete, Lambayeque y Tarma",
+      "ph": [
+        6.0,
+        6.8
+      ],
+      "temperature": [
+        14.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–22 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 2,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 56,
+      "name": "Rabanito",
+      "scientificName": "Raphanus sativus, grupo Radicula",
+      "zone": "Costa Central y valles interandinos; Lima, Huaral, Cañete y Tarma",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        15.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.2,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 57,
+      "name": "Nabo",
+      "scientificName": "Brassica rapa subsp. rapa",
+      "zone": "Costa Central y valles interandinos; Lima, Huaral, Cañete, Tarma y Huancayo",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        10.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "10–18 °C, período de promedio no especificado; cartilla de nabo",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 0.6,
+      "ecMax": 1,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 58,
+      "name": "Alcachofa",
+      "scientificName": "Cynara cardunculus var. scolymus (sin. Cynara scolymus)",
+      "zone": "Costa Central y valles interandinos; Rímac, Chillón, Huaral-Chancay y Concepción",
+      "ph": [
+        6.4,
+        6.8
+      ],
+      "temperature": [
+        12.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 1.5,
+      "ecMax": 6.1,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Clay Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 59,
+      "name": "Holantao o arveja china",
+      "scientificName": "Pisum sativum var. saccharatum",
+      "zone": "Costa Central irrigada; Huaral-Chancay, Santa Rosa, Rímac y Chillón",
+      "ph": [
+        5.5,
+        6.7
+      ],
+      "temperature": [
+        14.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 60,
+      "name": "Pepino dulce",
+      "scientificName": "Solanum muricatum",
+      "zone": "Costa Norte/Central/Sur; Cañete, Huaral-Chancay, La Libertad, Santa y Arequipa",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        14.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.8,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 61,
+      "name": "Maíz amarillo duro",
+      "scientificName": "Zea mays subsp. mays",
+      "zone": "Costa Norte/Central/Sur irrigada y Selva; seleccionar híbrido por localidad.",
+      "ph": [
+        5.0,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        33.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–33 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 1,
+      "ecMax": 1.7,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay",
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 62,
+      "name": "Maíz choclo",
+      "scientificName": "Zea mays, cultivares para mazorca tierna",
+      "zone": "Costa Central irrigada (Lima, Huaral, Cañete, Chincha) y valles interandinos; cultivar según altitud.",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        18.0,
+        33.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–33 °C, período de promedio no especificado; referencia general de especie, no óptimo específico de cada cultivar de choclo",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 1,
+      "ecMax": 1.7,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Silty Clay Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 63,
+      "name": "Arroz bajo riego",
+      "scientificName": "Oryza sativa",
+      "zone": "Costa Norte irrigada (Tumbes, Piura, Lambayeque, La Libertad), Costa Sur arrocera y Selva.",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        95,
+        100
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": 1.5,
+      "ecMax": 3,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay",
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 64,
+      "name": "Quinua",
+      "scientificName": "Chenopodium quinoa",
+      "zone": "Costa irrigada con cultivares adaptados (Lima y Arequipa); también valles interandinos y Altiplano.",
+      "ph": [
+        5.5,
+        8.0
+      ],
+      "temperature": [
+        14.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "Óptimo: 14–18 °C, período de promedio no especificado. registra adaptación costera a 18–28 °C; no es el mismo concepto.",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        45,
+        65
+      ],
+      "ecMin": 4,
+      "ecMax": 8,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 65,
+      "name": "Kiwicha",
+      "scientificName": "Amaranthus caudatus",
+      "zone": "Valles interandinos templados y zonas bajas abrigadas; Costa bajo evaluación de cultivar y campaña.",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        21.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "21–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": null,
+      "ecMax": 2.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 66,
+      "name": "Cañihua o kañiwa",
+      "scientificName": "Chenopodium pallidicaule",
+      "zone": "Altiplano y Sierra alta; no se presume aptitud para la Costa cálida.",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        10.0,
+        16.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "10–16 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        45,
+        65
+      ],
+      "ecMin": 2,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 67,
+      "name": "Trigo harinero",
+      "scientificName": "Triticum aestivum",
+      "zone": "Sierra y valles interandinos; irrigaciones costeras con cultivar y campaña apropiados.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        15.0,
+        23.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–23 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 2,
+      "ecMax": 6,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Silty Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 68,
+      "name": "Cebada para grano",
+      "scientificName": "Hordeum vulgare",
+      "zone": "Sierra y valles interandinos; posible evaluación invernal bajo riego en Costa.",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        15.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": 3,
+      "ecMax": 8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 69,
+      "name": "Avena para grano",
+      "scientificName": "Avena sativa",
+      "zone": "Sierra y valles interandinos de clima fresco; Costa invernal, sujeta a validación local.",
+      "ph": [
+        5.0,
+        6.0
+      ],
+      "temperature": [
+        16.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 2,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 70,
+      "name": "Sorgo granífero",
+      "scientificName": "Sorghum bicolor",
+      "zone": "Valles cálidos irrigados de Costa y zonas cálidas del país; diferenciar cultivares graníferos y forrajeros.",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        22.0,
+        35.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–35 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        45,
+        65
+      ],
+      "ecMin": 2.5,
+      "ecMax": 6.8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Silty Clay Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 71,
+      "name": "Centeno para grano",
+      "scientificName": "Secale cereale",
+      "zone": "Sierra de clima fresco; aptitud costera no establecida en las fuentes consultadas.",
+      "ph": [
+        5.5,
+        6.0
+      ],
+      "temperature": [
+        15.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 3,
+      "ecMax": 11.4,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Loamy Sand"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 72,
+      "name": "Frijol común para grano seco",
+      "scientificName": "Phaseolus vulgaris",
+      "zone": "Costa Norte/Central/Sur y valles interandinos; seleccionar variedad por campaña.",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        18.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–26 °C, mejor desarrollo; el manual no precisa media diaria ni día/noche",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 0.6,
+      "ecMax": 1,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 73,
+      "name": "Pallar para grano seco",
+      "scientificName": "Phaseolus lunatus",
+      "zone": "Costa Central/Sur, especialmente valles irrigados de Ica; seleccionar cultivar.",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        16.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 74,
+      "name": "Caupí o frijol Castilla",
+      "scientificName": "Vigna unguiculata subsp. unguiculata",
+      "zone": "Costa Norte cálida; Tumbes, Piura, Lambayeque y La Libertad.",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        20.0,
+        35.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–35 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 1.5,
+      "ecMax": 4.9,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 75,
+      "name": "Frijol mungo o loctao",
+      "scientificName": "Vigna radiata",
+      "zone": "Costa Norte: antecedente experimental documentado en el valle del Medio Piura; validar cultivar.",
+      "ph": [
+        5.5,
+        6.2
+      ],
+      "temperature": [
+        21.0,
+        36.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "21–36 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 76,
+      "name": "Garbanzo",
+      "scientificName": "Cicer arietinum",
+      "zone": "Costa irrigada de estación fresca y valles interandinos; validar cultivar y calendario.",
+      "ph": [
+        6.0,
+        8.5
+      ],
+      "temperature": [
+        15.0,
+        29.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–29 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        55,
+        70
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 77,
+      "name": "Lenteja",
+      "scientificName": "Lens culinaris",
+      "zone": "Valles interandinos; Costa de estación fresca bajo validación local.",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        15.0,
+        29.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–29 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 78,
+      "name": "Arveja para grano seco",
+      "scientificName": "Pisum sativum",
+      "zone": "Sierra y valles interandinos; Costa Central en campaña fresca.",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        10.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "10–24 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 0.8,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 79,
+      "name": "Haba para grano seco",
+      "scientificName": "Vicia faba",
+      "zone": "Principalmente Sierra y valles altoandinos; no se presume aptitud de Costa cálida.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 1,
+      "ecMax": 1.6,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 80,
+      "name": "Tarwi o chocho",
+      "scientificName": "Lupinus mutabilis",
+      "zone": "Sierra y valles interandinos templados; adaptación costera por verificar.",
+      "ph": [
+        5.0,
+        6.5
+      ],
+      "temperature": [
+        18.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–24 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 81,
+      "name": "Soya",
+      "scientificName": "Glycine max",
+      "zone": "Selva y valles cálidos; Costa bajo riego con cultivar adaptado al fotoperíodo.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        20.0,
+        33.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–33 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 2,
+      "ecMax": 5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 82,
+      "name": "Maní",
+      "scientificName": "Arachis hypogaea",
+      "zone": "Costa Norte y Selva; suelos drenados y cultivar adaptado.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        22.0,
+        32.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–32 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 1.5,
+      "ecMax": 3.2,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 83,
+      "name": "Guandul o frijol de palo",
+      "scientificName": "Cajanus cajan",
+      "zone": "Costa Norte cálida y Selva; adaptación local y duración del ciclo según cultivar.",
+      "ph": [
+        5.0,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        38.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–38 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 84,
+      "name": "Algodón Pima/Tangüis",
+      "scientificName": "Gossypium barbadense",
+      "zone": "Costa Norte y Central/Sur irrigada; Pima y Tangüis según valle.",
+      "ph": [
+        5.2,
+        7.2
+      ],
+      "temperature": [
+        22.0,
+        32.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–32 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 3,
+      "ecMax": 7.7,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Clay Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 85,
+      "name": "Caña de azúcar",
+      "scientificName": "Saccharum officinarum; cultivares comerciales de Saccharum spp.",
+      "zone": "Costa Norte/Central irrigada y valles cálidos; diferenciar híbridos comerciales.",
+      "ph": [
+        5.0,
+        8.0
+      ],
+      "temperature": [
+        24.0,
+        37.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "24–37 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1,
+      "ecMax": 1.7,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 86,
+      "name": "Girasol",
+      "scientificName": "Helianthus annuus",
+      "zone": "Valles templados a cálidos; Costa bajo riego con cultivar y campaña validados.",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        17.0,
+        34.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "17–34 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 2,
+      "ecMax": 4.8,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 87,
+      "name": "Ajonjolí o sésamo",
+      "scientificName": "Sesamum indicum",
+      "zone": "Costa Norte cálida y Selva; antecedentes de investigación peruana, validar cultivar.",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        55,
+        70
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": null,
+      "ecMax": 2.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 88,
+      "name": "Linaza o lino oleaginoso",
+      "scientificName": "Linum usitatissimum",
+      "zone": "Sierra y valles interandinos templados; Costa fresca sujeta a ensayo.",
+      "ph": [
+        6.0,
+        6.5
+      ],
+      "temperature": [
+        16.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–24 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 1,
+      "ecMax": 1.7,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 89,
+      "name": "Higuerilla o ricino",
+      "scientificName": "Ricinus communis",
+      "zone": "Costa cálida: potencial industrial señalado; verificar viabilidad agronómica local. Uso industrial, no alimentario.",
+      "ph": [
+        5.0,
+        6.5
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 2,
+      "ecMax": 3.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 90,
+      "name": "Cártamo",
+      "scientificName": "Carthamus tinctorius",
+      "zone": "Perú: antecedente experimental; Costa seca irrigada como ámbito de evaluación, sin validación comercial actual acreditada.",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        20.0,
+        32.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–32 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        55,
+        70
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": 3,
+      "ecMax": 5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 91,
+      "name": "Papa",
+      "scientificName": "Solanum tuberosum",
+      "zone": "Sierra; Costa Central/Sur irrigada en campaña fresca, con variedad adaptada.",
+      "ph": [
+        5.0,
+        6.2
+      ],
+      "temperature": [
+        15.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1,
+      "ecMax": 1.7,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 92,
+      "name": "Camote",
+      "scientificName": "Ipomoea batatas",
+      "zone": "Costa Norte/Central/Sur y valles interandinos moderados; 329 documentado en valles costeros.",
+      "ph": [
+        5.0,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 1,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 93,
+      "name": "Yuca",
+      "scientificName": "Manihot esculenta",
+      "zone": "Selva y valles cálidos; Costa cálida irrigada, previa selección de variedad y campaña.",
+      "ph": [
+        5.5,
+        8.0
+      ],
+      "temperature": [
+        20.0,
+        29.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–29 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 94,
+      "name": "Arracacha",
+      "scientificName": "Arracacia xanthorrhiza",
+      "zone": "Valles interandinos templados; no se presume adaptación a Costa cálida.",
+      "ph": [
+        5.0,
+        6.0
+      ],
+      "temperature": [
+        14.0,
+        21.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–21 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sand",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 95,
+      "name": "Yacón",
+      "scientificName": "Smallanthus sonchifolius (sin. Polymnia sonchifolia)",
+      "zone": "Valles interandinos; manual basado en Cajamarca. Aptitud costera pendiente de validación.",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        14.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–20 °C, óptimo; no especifica media diaria ni día/noche",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 96,
+      "name": "Maca",
+      "scientificName": "Lepidium meyenii",
+      "zone": "Sierra alta, 3900–4500 m; no recomendar para Costa con esta evidencia.",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        7.0,
+        12.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "7 - 12 °C",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 97,
+      "name": "Oca",
+      "scientificName": "Oxalis tuberosa",
+      "zone": "Sierra y valles altoandinos; adaptación costera no acreditada.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        12.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–24 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 98,
+      "name": "Olluco",
+      "scientificName": "Ullucus tuberosus",
+      "zone": "Sierra y valles altoandinos; adaptación costera no acreditada.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        12.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 99,
+      "name": "Mashua",
+      "scientificName": "Tropaeolum tuberosum",
+      "zone": "Sierra y valles altoandinos; adaptación costera no acreditada.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        12.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 100,
+      "name": "Achira comestible",
+      "scientificName": "Canna edulis",
+      "zone": "Valles andinos abrigados y ambientes tropicales; validar ecotipo y uso alimentario local.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.8,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 101,
+      "name": "Mauka o chago",
+      "scientificName": "Mirabilis expansa",
+      "zone": "Valles interandinos; cultivo andino minoritario, sin validación costera en estas fuentes.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        12.0,
+        20.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–20 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 102,
+      "name": "Ajipa",
+      "scientificName": "Pachyrhizus ahipa",
+      "zone": "Ámbito andino; confirmar disponibilidad y adaptación del material en la localidad peruana antes de recomendar.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        12.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–22 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 103,
+      "name": "Jícama",
+      "scientificName": "Pachyrhizus erosus",
+      "zone": "Candidato introducido para zonas cálidas; aptitud productiva peruana y costera pendiente de validación local.",
+      "ph": [
+        6.5,
+        8.0
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 104,
+      "name": "Ashipa o jíquima amazónica",
+      "scientificName": "Pachyrhizus tuberosus",
+      "zone": "Amazonía cálida; validar material local. No confundir con P. erosus ni P. ahipa.",
+      "ph": [
+        5.0,
+        5.5
+      ],
+      "temperature": [
+        25.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "25–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 105,
+      "name": "Pituca o taro",
+      "scientificName": "Colocasia esculenta",
+      "zone": "Selva cálida húmeda; diferenciar materiales de secano y de inundación. Costa: validación pendiente.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        21.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "21–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        85,
+        95
+      ],
+      "ambientHumidity": [
+        75,
+        90
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Clay Loam",
+        "Silty Clay"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 106,
+      "name": "Uncucha",
+      "scientificName": "Xanthosoma sagittifolium",
+      "zone": "Selva cálida; cultivo de raíz con drenaje y material local apropiados. Costa: validación pendiente.",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        20.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 107,
+      "name": "Ñame",
+      "scientificName": "Dioscorea alata",
+      "zone": "Selva y zonas tropicales cálidas; introducido, validar cultivar y sanidad del material.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        20.0,
+        32.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–32 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Clay Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 108,
+      "name": "Sachapapa",
+      "scientificName": "Dioscorea trifida",
+      "zone": "Amazonía; cultivo nativo de ambientes tropicales, sin aptitud costera demostrada en estas fuentes.",
+      "ph": [
+        6.0,
+        6.7
+      ],
+      "temperature": [
+        18.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 109,
+      "name": "Dale dale",
+      "scientificName": "Calathea allouia",
+      "zone": "Amazonía cálida húmeda; cultivo de raíces subutilizado. Costa: validación pendiente.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        22.0,
+        31.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–31 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 110,
+      "name": "Maranta o arrurruz",
+      "scientificName": "Maranta arundinacea",
+      "zone": "Ámbito tropical húmedo; candidato de almidón, verificar presencia y desempeño local antes de recomendar.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        23.0,
+        29.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "23–29 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 111,
+      "name": "Aguaymanto",
+      "scientificName": "Physalis peruviana",
+      "zone": "Valles interandinos templados; Costa sujeta a validación de ecotipo, campaña y sanidad.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        16.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.8,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 112,
+      "name": "Tomate de árbol",
+      "scientificName": "Solanum betaceum (sin. Cyphomandra betacea)",
+      "zone": "Valles interandinos y Selva Alta templada; no asumir aptitud de Costa cálida.",
+      "ph": [
+        6.3,
+        7.0
+      ],
+      "temperature": [
+        16.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–22 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 113,
+      "name": "Cocona",
+      "scientificName": "Solanum sessiliflorum",
+      "zone": "Selva cálida; manual para San Gabán, 0–1500 m. No confundir con naranjilla.",
+      "ph": [
+        5.0,
+        6.2
+      ],
+      "temperature": [
+        18.0,
+        27.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–27 °C, buen desarrollo; no especifica media diaria ni día/noche",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        75,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 114,
+      "name": "Naranjilla o lulo",
+      "scientificName": "Solanum quitoense",
+      "zone": "Selva Alta y yungas templadas húmedas; validar cultivar. Especie distinta de cocona.",
+      "ph": [
+        6.5,
+        7.0
+      ],
+      "temperature": [
+        15.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        75,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay Loam",
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 115,
+      "name": "Tumbo serrano",
+      "scientificName": "Passiflora tripartita var. mollissima (ficha P. mollissima)",
+      "zone": "Valles interandinos y yungas frescas; adaptación a Costa cálida no establecida.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        15.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–18 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 116,
+      "name": "Pacay",
+      "scientificName": "Inga feuillei",
+      "zone": "Valles interandinos abrigados y valles irrigados de Costa; validar variedad y manejo local.",
+      "ph": [
+        5.0,
+        6.5
+      ],
+      "temperature": [
+        22.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 117,
+      "name": "Sapote costeño",
+      "scientificName": "Colicodendron scabridum (sin. Capparis scabrida)",
+      "zone": "Costa Norte: especie nativa documentada en La Libertad. Candidato agroforestal; aptitud de cultivo productivo pendiente.",
+      "ph": [
+        6.5,
+        8.2
+      ],
+      "temperature": [
+        20.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20 - 30 °C",
+      "soilMoistureCC": [
+        45,
+        60
+      ],
+      "ambientHumidity": [
+        45,
+        65
+      ],
+      "ecMin": 2,
+      "ecMax": 6,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam",
+        "Loamy Sand",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 118,
+      "name": "Algarrobo",
+      "scientificName": "Prosopis pallida",
+      "zone": "Costa Norte seca; especie agroforestal. Confirmar identificación taxonómica del material.",
+      "ph": [
+        6.8,
+        8.2
+      ],
+      "temperature": [
+        22.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–28 °C, período de promedio no especificado; referencia general no validada como óptimo local de producción",
+      "soilMoistureCC": [
+        40,
+        55
+      ],
+      "ambientHumidity": [
+        40,
+        60
+      ],
+      "ecMin": 4,
+      "ecMax": 8,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sand",
+        "Sandy Loam",
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 119,
+      "name": "Tara",
+      "scientificName": "Tara spinosa (sin. Caesalpinia spinosa)",
+      "zone": "Sierra y cultivo agroforestal en Costa Central: plantaciones documentadas en Cañete, Lima.",
+      "ph": [
+        6.0,
+        7.8
+      ],
+      "temperature": [
+        14.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14 - 24 °C",
+      "soilMoistureCC": [
+        50,
+        65
+      ],
+      "ambientHumidity": [
+        45,
+        65
+      ],
+      "ecMin": 1.5,
+      "ecMax": 3.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Sandy Loam",
+        "Loam",
+        "Clay Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 120,
+      "name": "Ciruela criolla",
+      "scientificName": "Spondias purpurea",
+      "zone": "Costa Norte cálida; producción documentada en Piura. No confundir con ciruelo europeo.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        22.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "22–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 121,
+      "name": "Culantro o cilantro",
+      "scientificName": "Coriandrum sativum",
+      "zone": "Costa irrigada en campaña fresca y valles templados; ajustar calendario a floración prematura.",
+      "ph": [
+        5.5,
+        7.5
+      ],
+      "temperature": [
+        15.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 122,
+      "name": "Perejil",
+      "scientificName": "Petroselinum crispum",
+      "zone": "Costa Central: Rímac, Chillón, Cañete y Huaral-Chancay; otoño e invierno.",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        10.0,
+        18.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "10–18 °C, óptimo; no precisa media diaria ni día/noche",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 123,
+      "name": "Albahaca",
+      "scientificName": "Ocimum basilicum",
+      "zone": "Costa Central: ensayo productivo en Calango, valle de Mala, Lima, a 200 m.",
+      "ph": [
+        5.8,
+        6.8
+      ],
+      "temperature": [
+        20.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "20–25 °C, óptimo de referencia bibliográfica; no precisa media diaria ni día/noche",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.8,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 124,
+      "name": "Orégano",
+      "scientificName": "Origanum vulgare",
+      "zone": "Valles y laderas secas de Tacna, Moquegua, Arequipa y Áncash, 500–3000 m. No equivale a toda la Costa baja.",
+      "ph": [
+        5.5,
+        6.8
+      ],
+      "temperature": [
+        15.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–22 °C, óptimo; no precisa media diaria ni día/noche",
+      "soilMoistureCC": [
+        55,
+        70
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 125,
+      "name": "Romero",
+      "scientificName": "Salvia rosmarinus (sin. Rosmarinus officinalis)",
+      "zone": "Ámbito peruano de cultivo descrito; Costa seca irrigada como ámbito de evaluación local.",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        18.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        45,
+        60
+      ],
+      "ambientHumidity": [
+        40,
+        55
+      ],
+      "ecMin": 2,
+      "ecMax": 3.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 126,
+      "name": "Tomillo",
+      "scientificName": "Thymus vulgaris",
+      "zone": "Ámbito peruano de cultivo descrito; Costa seca irrigada sujeta a validación de localidad.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        16.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "16–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        50,
+        65
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 127,
+      "name": "Salvia",
+      "scientificName": "Salvia officinalis",
+      "zone": "Ámbito peruano de cultivo descrito; valles templados. Costa: validar desempeño local.",
+      "ph": [
+        5.0,
+        6.5
+      ],
+      "temperature": [
+        15.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        55,
+        70
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 128,
+      "name": "Hierbabuena crespa",
+      "scientificName": "Mentha spicata var. crispa",
+      "zone": "Costa Central/Norte: antecedente de adaptación de hierbabuena en Nuevo Chimbote; confirmar variedad del material.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        15.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–25 °C, período de promedio no especificado, ficha exclusiva de var. crispa; no extrapolar a toda Mentha spicata",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 129,
+      "name": "Menta piperita",
+      "scientificName": "Mentha × piperita",
+      "zone": "Costa Central/Norte: antecedente de adaptación de menta en Nuevo Chimbote; confirmar identidad del material.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        15.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        80,
+        90
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 130,
+      "name": "Manzanilla",
+      "scientificName": "Matricaria chamomilla (sin. Matricaria recutita)",
+      "zone": "Valles templados y Costa: adaptación intermedia en el ensayo de Nuevo Chimbote.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        19.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "19–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 2.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 131,
+      "name": "Toronjil",
+      "scientificName": "Melissa officinalis",
+      "zone": "Valles templados y Costa: adaptación intermedia en el ensayo de Nuevo Chimbote.",
+      "ph": [
+        5.0,
+        6.0
+      ],
+      "temperature": [
+        14.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 1.8,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 132,
+      "name": "Cedrón",
+      "scientificName": "Aloysia citrodora (sin. Aloysia triphylla)",
+      "zone": "Valles templados y Costa Central/Norte: adaptación local documentada en Nuevo Chimbote.",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 1.8,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 133,
+      "name": "Hierba luisa",
+      "scientificName": "Cymbopogon citratus",
+      "zone": "Ambientes cálidos y Costa irrigada: antecedente de adaptación en Nuevo Chimbote.",
+      "ph": [
+        5.0,
+        5.8
+      ],
+      "temperature": [
+        24.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "24–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 134,
+      "name": "Huacatay",
+      "scientificName": "Tagetes minuta",
+      "zone": "Costa, Sierra y Selva hasta 3200 m; antecedente de adaptación de huacatay en Nuevo Chimbote.",
+      "ph": [
+        5.8,
+        7.5
+      ],
+      "temperature": [
+        14.0,
+        24.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14 - 24 °C",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 135,
+      "name": "Paico",
+      "scientificName": "Dysphania ambrosioides (sin. Chenopodium ambrosioides)",
+      "zone": "Valles templados y Costa Central/Norte: adaptación local documentada en Nuevo Chimbote.",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        15.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–22 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 2.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 136,
+      "name": "Chincho",
+      "scientificName": "Tagetes elliptica",
+      "zone": "Ámbito andino; antecedente de adaptación de chincho en Nuevo Chimbote. Confirmar identificación del material del ensayo.",
+      "ph": [
+        5.8,
+        7.5
+      ],
+      "temperature": [
+        13.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "13 - 22 °C",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 137,
+      "name": "Sábila",
+      "scientificName": "Aloe vera (sin. Aloe barbadensis)",
+      "zone": "Costa irrigada: antecedente de adaptación en Nuevo Chimbote. Controlar drenaje y calidad del gel.",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        19.0,
+        27.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "19–27 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        40,
+        55
+      ],
+      "ambientHumidity": [
+        40,
+        55
+      ],
+      "ecMin": 2.5,
+      "ecMax": 4.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 138,
+      "name": "Anís",
+      "scientificName": "Pimpinella anisum",
+      "zone": "Valles templados; Costa: adaptación intermedia en el ensayo de Nuevo Chimbote.",
+      "ph": [
+        6.5,
+        7.0
+      ],
+      "temperature": [
+        18.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        60,
+        75
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 139,
+      "name": "Hinojo aromático",
+      "scientificName": "Foeniculum vulgare",
+      "zone": "Ámbito peruano de cultivo descrito; valles templados. Costa: evaluar material para hojas o semilla.",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        15.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "15–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": 2,
+      "ecMax": 3.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 140,
+      "name": "Comino",
+      "scientificName": "Cuminum cyminum",
+      "zone": "Cultivo aromático mencionado; delimitar zona productiva peruana y evaluar ciclo en ambiente seco antes de recomendar.",
+      "ph": [
+        5.0,
+        6.5
+      ],
+      "temperature": [
+        17.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "17–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        55,
+        70
+      ],
+      "ambientHumidity": [
+        45,
+        60
+      ],
+      "ecMin": 2,
+      "ecMax": 3.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 141,
+      "name": "Alfalfa",
+      "scientificName": "Medicago sativa",
+      "zone": "Costa Sur irrigada, Arequipa; también valles interandinos y Sierra con cultivar y dormancia adecuados.",
+      "ph": [
+        6.5,
+        7.5
+      ],
+      "temperature": [
+        21.0,
+        27.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "21–27 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        65,
+        80
+      ],
+      "ambientHumidity": [
+        50,
+        65
+      ],
+      "ecMin": 1.2,
+      "ecMax": 2,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Clay Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 142,
+      "name": "Raigrás italiano",
+      "scientificName": "Lolium multiflorum",
+      "zone": "Sierra y valles templados; incluye altitudes desde 0 m, sin demostrar aptitud uniforme para toda la Costa.",
+      "ph": [
+        5.0,
+        7.5
+      ],
+      "temperature": [
+        14.0,
+        30.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–30 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 2.5,
+      "ecMax": 4,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Clay Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 143,
+      "name": "Raigrás inglés",
+      "scientificName": "Lolium perenne",
+      "zone": "Sierra y valles templados de altura;: 2000–4500 m. Costa no validada en estas fuentes.",
+      "ph": [
+        5.0,
+        7.0
+      ],
+      "temperature": [
+        14.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 2.5,
+      "ecMax": 5.6,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 144,
+      "name": "Trébol blanco",
+      "scientificName": "Trifolium repens",
+      "zone": "Sierra y valles templados de altura;: 2000–4400 m. Costa: adaptación pendiente de validación.",
+      "ph": [
+        5.5,
+        7.0
+      ],
+      "temperature": [
+        14.0,
+        22.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–22 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 1,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 145,
+      "name": "Trébol rojo",
+      "scientificName": "Trifolium pratense",
+      "zone": "Sierra y valles templados de altura;: 2000–4400 m. Costa: adaptación pendiente de validación.",
+      "ph": [
+        6.0,
+        7.5
+      ],
+      "temperature": [
+        18.0,
+        25.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "18–25 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": null,
+      "ecMax": 2,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam",
+        "Silty Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 146,
+      "name": "Pasto elefante",
+      "scientificName": "Cenchrus purpureus (sin. Pennisetum purpureum)",
+      "zone": "Costa Central: ensayo con pasto elefante morado; también ambientes tropicales, con material adecuado.",
+      "ph": [
+        5.0,
+        6.5
+      ],
+      "temperature": [
+        21.0,
+        40.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "21–40 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        65,
+        80
+      ],
+      "ecMin": 2,
+      "ecMax": 3.5,
+      "ecOperator": "<=",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 147,
+      "name": "Pasto ovillo o dáctilo",
+      "scientificName": "Dactylis glomerata",
+      "zone": "Sierra altoandina;: 3000–4500 m. No se presume adaptación a Costa cálida.",
+      "ph": [
+        6.0,
+        6.5
+      ],
+      "temperature": [
+        12.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "12–26 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        70,
+        80
+      ],
+      "ambientHumidity": [
+        60,
+        75
+      ],
+      "ecMin": 1,
+      "ecMax": 1.5,
+      "ecOperator": "<=",
+      "ecMethod": "ECe",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 148,
+      "name": "Vicia forrajera",
+      "scientificName": "Vicia sativa subsp. sativa",
+      "zone": "Sierra y valles templados;: V. sativa a 2000–4400 m. Confirmar subespecie y cultivar.",
+      "ph": [
+        6.0,
+        7.0
+      ],
+      "temperature": [
+        14.0,
+        23.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–23 °C, período de promedio no especificado, referencia de subsp. sativa; identidad del material local por confirmar",
+      "soilMoistureCC": [
+        65,
+        75
+      ],
+      "ambientHumidity": [
+        55,
+        70
+      ],
+      "ecMin": null,
+      "ecMax": 2.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 149,
+      "name": "Café arábica",
+      "scientificName": "Coffea arabica",
+      "zone": "Selva Alta; manejo documentado en el VRAEM. No se presume aptitud para la Costa desértica.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        14.0,
+        28.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "14–28 °C, período de promedio no especificado",
+      "soilMoistureCC": [
+        75,
+        85
+      ],
+      "ambientHumidity": [
+        70,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    },
+    {
+      "id": 150,
+      "name": "Cacao",
+      "scientificName": "Theobroma cacao",
+      "zone": "Amazonía y valles tropicales húmedos; San Martín y otros ámbitos de Selva. Costa: no generalizar adaptación.",
+      "ph": [
+        5.5,
+        6.5
+      ],
+      "temperature": [
+        24.0,
+        26.0
+      ],
+      "temperatureBasis": "ambient_reference",
+      "temperatureContext": "24–26 °C, media anual recomendada; no equivale a media diaria ni rango día/noche",
+      "soilMoistureCC": [
+        75,
+        90
+      ],
+      "ambientHumidity": [
+        75,
+        85
+      ],
+      "ecMin": null,
+      "ecMax": 1.5,
+      "ecOperator": "<",
+      "ecMethod": "not_reported",
+      "textures": [
+        "Clay",
+        "Clay Loam",
+        "Loam",
+        "Sandy Loam"
+      ],
+      "origin": "catalogo_configurado_usuario",
+      "ecPolicy": "mayor_limite_por_decision_usuario"
+    }
+  ]
+}

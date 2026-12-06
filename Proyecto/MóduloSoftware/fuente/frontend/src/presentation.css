@@ -1,0 +1,5 @@
+[data-shared-dashboard] .account-control{display:none}
+.shared-access-badge{font-size:10px;color:var(--muted);padding:6px 10px;border:1px solid var(--line);border-radius:18px;white-space:nowrap}
+[data-shared-dashboard] .readonly-form input:disabled,[data-shared-dashboard] .readonly-form select:disabled,[data-shared-dashboard] .readonly-form textarea:disabled{opacity:1;color:var(--muted);cursor:default}
+[data-shared-dashboard] .readonly-form button:disabled{cursor:default}
+@media(max-width:520px){.shared-access-badge{font-size:9px;padding:5px 7px}.topbar-actions{gap:9px}}

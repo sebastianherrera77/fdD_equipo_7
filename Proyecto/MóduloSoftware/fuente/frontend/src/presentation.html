@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#101311"><meta name="description" content="AllpaTech. Monitoreo de suelos y registro de mediciones.">
+ <title>AllpaTech · Vista compartida</title><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%2318221b'/%3E%3Cpath d='M10 29L20 9l10 20M14 23h12' fill='none' stroke='%23a5c895' stroke-width='3'/%3E%3C/svg%3E">
+ <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/app.css">
+ <link rel="stylesheet" href="/presentation.css">
+</head>
+<body data-shared-dashboard="true">
+ <a class="skip-link" href="#content">Saltar al contenido</a>
+ <aside class="sidebar" id="sidebar">
+  <a class="brand" href="#dashboard" aria-label="AllpaTech, inicio"><span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m7 28 11-21 11 21M11 21h14"/></svg></span><span>allpa<span class="brand-light">tech</span></span></a>
+  <span class="nav-caption">ESPACIO DE TRABAJO</span>
+  <nav aria-label="Navegación principal">
+   <a href="#dashboard" data-route="dashboard"><i data-lucide="layout-dashboard"></i>Vista general</a>
+   <a href="#sensors" data-route="sensors"><i data-lucide="activity"></i>Sensores</a>
+   <a href="#location" data-route="location"><i data-lucide="map-pin"></i>Mapa de suelos</a>
+   <a href="#diagnosis" data-route="diagnosis"><i data-lucide="sprout"></i>Análisis</a>
+   <a href="#history" data-route="history"><i data-lucide="history"></i>Historial</a>
+   <span class="nav-caption">SISTEMA</span>
+   <a href="#devices" data-route="devices"><i data-lucide="radio"></i>Adquisición</a>
+   <a href="#settings" data-route="settings"><i data-lucide="sliders-horizontal"></i>Configuración</a>
+  </nav>
+  <div class="sidebar-foot"><span class="brand-monogram">A</span><span>AllpaTech<small>Monitoreo de suelos</small></span></div>
+ </aside>
+ <button class="mobile-scrim" data-action="menu" aria-label="Cerrar navegación" hidden></button>
+ <div class="app-main">
+  <header class="topbar"><div class="breadcrumb"><button class="icon-button mobile-menu" data-action="menu" aria-label="Abrir navegación" aria-expanded="false"><i data-lucide="menu"></i></button><span>Plataforma</span><i data-lucide="chevron-right"></i><strong id="breadcrumb">Vista general</strong></div><div class="topbar-actions"><span class="shared-access-badge">Solo lectura</span><span id="header-mode" class="connection-label">Sin lecturas</span><button class="icon-button" data-action="theme" aria-label="Cambiar apariencia"><i data-lucide="sun-moon"></i></button><div class="account-control"><button id="account-button" class="account-avatar" aria-label="Abrir menú de cuenta" aria-expanded="false" aria-controls="account-menu">—</button><div id="account-menu" class="account-menu" hidden><strong id="account-name"></strong><span id="account-email"></span><button id="logout-button" type="button">Cerrar sesión<i data-lucide="arrow-right"></i></button></div></div></div></header>
+  <main id="content" tabindex="-1"><div class="boot-skeleton" aria-label="Cargando"><div></div><div></div><div></div></div></main>
+  <footer class="footer"><span>AllpaTech</span><span>Perú</span></footer>
+ </div>
+ <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+ <noscript>Activa JavaScript para utilizar AllpaTech.</noscript>
+ <script type="module" src="/presentation.js"></script>
+</body>
+</html>

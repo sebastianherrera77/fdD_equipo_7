@@ -1,0 +1,40 @@
+{
+  "name": "allpatech",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node backend/dist/main.js",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "node scripts/build.mjs",
+    "build:backend": "tsc -p backend/tsconfig.json",
+    "typecheck": "tsc -p backend/tsconfig.json --noEmit",
+    "check:supabase": "npm run build:backend && node scripts/check-supabase.mjs",
+    "dev": "npm run build && node --watch backend/dist/main.js",
+    "start:legacy": "node legacy/server.mjs",
+    "test": "npm run build && node --test domain.test.mjs model.test.mjs server.test.mjs backend.test.mjs supabase.test.mjs auth.test.mjs geo.test.mjs catalog.test.mjs analysis.test.mjs sampling.test.mjs presentation.test.mjs frontend/sampling.test.mjs frontend/sampling-display.test.mjs frontend/shared-dashboard.test.mjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.0",
+    "@nestjs/config": "^4.0.0",
+    "@nestjs/core": "^11.1.0",
+    "@nestjs/platform-express": "^11.1.0",
+    "echarts": "^6.0.0",
+    "geotiff": "3.0.5",
+    "leaflet": "1.9.4",
+    "lucide": "^0.468.0",
+    "pngjs": "7.0.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/pngjs": "6.0.5",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0"
+  }
+}

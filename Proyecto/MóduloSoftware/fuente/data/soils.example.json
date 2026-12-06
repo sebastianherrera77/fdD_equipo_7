@@ -1,0 +1,1 @@
+{"version":1,"soils":[{"id":"tierra-1","name":"Tierra 1 (ejemplo ficticio)","ranges":{"ph":[6,7],"moisture":[30,65],"temperature":[18,30],"ec":[0.4,1.8]},"crops":["Cultivo 1","Cultivo 2"],"recommendations":["Reemplazar con recomendaciones de la base oficial."]}]}

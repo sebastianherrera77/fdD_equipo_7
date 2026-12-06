@@ -1,0 +1,12 @@
+import {build} from 'esbuild';
+import {mkdir,copyFile,writeFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const root=fileURLToPath(new URL('../',import.meta.url));
+await mkdir(path.join(root,'dist'),{recursive:true});
+await Promise.all(['index.html','style.css','presentation.html','presentation.css'].map(f=>copyFile(path.join(root,'frontend/src',f),path.join(root,'dist',f))));
+await copyFile(path.join(root,'shared/domain.js'),path.join(root,'dist/domain.js'));
+const result=await build({absWorkingDir:root,entryPoints:['frontend/src/dashboard.js'],bundle:true,minify:true,format:'esm',target:['es2022'],outfile:'dist/app.js',loader:{'.png':'dataurl'},legalComments:'eof',metafile:true});
+await build({absWorkingDir:root,entryPoints:['frontend/src/presentation.js'],bundle:true,minify:true,format:'esm',target:['es2022'],outfile:'dist/presentation.js',loader:{'.png':'dataurl'},legalComments:'eof'});
+await writeFile(path.join(root,'dist/build-info.json'),JSON.stringify({version:'2.0.0',bytes:result.metafile.outputs['dist/app.js'].bytes}));
+console.log('AllpaTech: build completado.');

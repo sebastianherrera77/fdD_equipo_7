@@ -1,0 +1,4 @@
+export const limits={ph:[0,14],moisture:[0,100],temperature:[-40,125],ec:[0,100]};
+export function validateReading(r){return r && Object.entries(limits).every(([k,[a,b]])=>typeof r[k]==='number'&&Number.isFinite(r[k])&&r[k]>=a&&r[k]<=b);}
+export function validateDatabase(db){if(!db||db.version!==1||!Array.isArray(db.soils))return false;const ids=new Set();return db.soils.every(s=>{if(!s||typeof s.id!=='string'||!s.id||ids.has(s.id)||typeof s.name!=='string'||!Array.isArray(s.crops)||!s.crops.every(c=>typeof c==='string')||!Array.isArray(s.recommendations)||!s.recommendations.every(c=>typeof c==='string'))return false;ids.add(s.id);return Object.keys(limits).every(k=>{const r=s.ranges?.[k];return Array.isArray(r)&&r.length===2&&r.every(Number.isFinite)&&r[0]<=r[1]&&r[0]>=limits[k][0]&&r[1]<=limits[k][1];});});}
+export function classify(r,db){return db.soils.filter(s=>Object.keys(limits).every(k=>r[k]>=s.ranges[k][0]&&r[k]<=s.ranges[k][1]));}
